@@ -1,0 +1,9 @@
+bin/
+obj/
+
+final_state.txt
+final_field.txt
+statistics.csv
+
+.vs/
+.vscode/
